@@ -27,7 +27,8 @@
   ],
   "main": "index.js",
   "scripts": {
-    "build": "tsc && node -e \"require('fs').copyFileSync('nodes/RenderHub/renderhub.svg', 'dist/nodes/RenderHub/renderhub.svg')\""
+    "build": "tsc && node -e \"require('fs').copyFileSync('nodes/RenderHub/renderhub.svg', 'dist/nodes/RenderHub/renderhub.svg')\"",
+    "lint": "tsc --noEmit"
   },
   "files": [
     "dist"

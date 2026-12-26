@@ -73,6 +73,21 @@ Learn more: https://render.softwarehub.vn/self-hosted
 
 ---
 
+## Release with npm Provenance & n8n Creator Portal
+
+This package includes a GitHub Actions workflow ([`.github/workflows/publish-npm.yml`](.github/workflows/publish-npm.yml)) that publishes releases to npm with **Sigstore provenance attestations** (`npm publish --provenance --access public`):
+
+1. Add an automation token from npm as the `NPM_TOKEN` repository secret in GitHub Settings → Secrets and variables → Actions.
+2. Bump `"version"` in `package.json` and commit to `main`.
+3. Tag and push to trigger the release:
+   ```bash
+   git tag v1.0.1 && git push origin v1.0.1
+   ```
+   You can also trigger a manual release via the **Actions → Publish to npm → Run workflow** button (`workflow_dispatch`).
+4. Once published on npm with provenance, submit `n8n-nodes-renderhub` for verification in the [n8n Creator Portal](https://creators.n8n.io/).
+
+---
+
 ## License
 
 MIT © 2026 [Vu Quy Thien](mailto:thienv29@gmail.com)
