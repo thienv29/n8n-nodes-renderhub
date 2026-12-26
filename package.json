@@ -1,0 +1,52 @@
+{
+  "name": "n8n-nodes-renderhub",
+  "version": "1.0.1",
+  "description": "Official RenderHub community node for n8n — convert HTML, URLs, Markdown, and JSON Invoices to crisp UTF-8 PDFs, clean cookie-banner-free screenshots, and 1200x630 OG images (Cloud or $149 Self-Hosted Docker).",
+  "license": "MIT",
+  "author": {
+    "name": "Vu Quy Thien",
+    "email": "thienv29@gmail.com"
+  },
+  "homepage": "https://render.softwarehub.vn/n8n",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thienv29/n8n-nodes-renderhub.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thienv29/n8n-nodes-renderhub/issues"
+  },
+  "keywords": [
+    "n8n-community-node-package",
+    "pdf",
+    "invoice",
+    "screenshot",
+    "html-to-pdf",
+    "markdown-to-pdf",
+    "og-image",
+    "renderhub"
+  ],
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').copyFileSync('nodes/RenderHub/renderhub.svg', 'dist/nodes/RenderHub/renderhub.svg')\""
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/RenderHubApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/RenderHub/RenderHub.node.js"
+    ]
+  },
+  "engines": {
+    "node": ">=18.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "n8n-workflow": "^3.6.2",
+    "typescript": "^7.1.2"
+  }
+}
